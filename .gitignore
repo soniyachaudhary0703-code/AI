@@ -1,0 +1,19 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build files
+dist/
+build/
+
+# Other
+.DS_Store
+
+# Extra files
+client/*.zip
+client/client/
